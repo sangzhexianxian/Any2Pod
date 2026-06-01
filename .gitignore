@@ -1,0 +1,54 @@
+# ── 敏感配置 ──
+.env
+*.secret
+credentials.json
+service-account.json
+
+# ── 运行时文件 ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── 输出目录 ──
+output/
+outputs/
+*.mp3
+*.srt
+# output/ 目录已整体排除，无需单独屏蔽 .txt .jpg
+
+# ── 日志 ──
+*.log
+*.log.*
+
+# ── 已处理记录 ──
+processed_uids.txt
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── Python ──
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── venv ──
+venv/
+.venv/
+env/
+.env.local
+
+# ── Windows ──
+$null
+*.vbs
+start.bat

@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "any2pod"
+version = "0.2.0"
+description = "万物皆可播客 · Anything to Podcast — AI-powered podcast generation from any text input"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Any2Pod Contributors" }
+]
+keywords = [
+    "podcast",
+    "tts",
+    "text-to-speech",
+    "ai",
+    "doubao",
+    "deepseek",
+    "volcengine",
+    "cover-generation",
+    "automation",
+    "播客",
+    "语音合成",
+    "AI播客",
+    "自动生成",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Communications :: Email",
+]
+dependencies = [
+    "websockets>=12.0",
+    "requests>=2.28",
+    "beautifulsoup4>=4.12",
+    "Pillow>=10.0",
+    "python-dotenv>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/sangzhexianxian/Any2Pod"
+Documentation = "https://github.com/sangzhexianxian/Any2Pod#readme"
+Repository = "https://github.com/sangzhexianxian/Any2Pod.git"
+Issues = "https://github.com/sangzhexianxian/Any2Pod/issues"
+
+[project.scripts]
+any2pod = "main:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "ruff>=0.3.0",
+]
+
+[tool.setuptools]
+py-modules = ["main", "podcast_engine", "cover_generator", "daemon"]
